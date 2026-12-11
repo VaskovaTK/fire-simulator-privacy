@@ -1,154 +1,261 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy — Fire Simulator</title>
+<title>Everflame — Privacy Policy</title>
 <style>
-  :root { color-scheme: light dark; }
-  body { margin:0 auto; max-width:46rem; padding:2rem 1rem 4rem;
-         font:16px/1.65 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
-         background:#fff; color:#1a1a1a; }
-  @media (prefers-color-scheme: dark) { body { background:#111; color:#e8e8e8; } a { color:#8ab4f8; } }
-  h1 { font-size:1.7rem; margin:0 0 .25rem; }
-  h2 { font-size:1.15rem; margin:2rem 0 .5rem; }
-  .sub { color:#777; margin:0 0 2rem; }
-  hr { border:0; border-top:1px solid #8884; margin:3rem 0; }
-  code { background:#8882; padding:.1em .35em; border-radius:3px; }
+  :root {
+    --bg: #ffffff; --fg: #1a1a1a; --muted: #5a5a5a; --accent: #d2600f;
+    --line: #e4e4e4; --card: #faf7f4;
+  }
+  :root:not([data-theme="light"]) { }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0d0c0c; --fg: #ececec; --muted: #a3a3a3; --accent: #ff8a2b;
+      --line: #2a2726; --card: #161312;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0d0c0c; --fg: #ececec; --muted: #a3a3a3; --accent: #ff8a2b;
+    --line: #2a2726; --card: #161312;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 16px/1.65 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 48px 16px 80px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; }
+  h2 { font-size: 21px; margin: 40px 0 10px; }
+  h3 { font-size: 17px; margin: 26px 0 8px; }
+  p, ul { margin: 10px 0; }
+  ul { padding-left: 22px; }
+  li { margin: 5px 0; }
+  a { color: var(--accent); }
+  .sub { color: var(--muted); margin: 0 0 4px; }
+  .flame { font-size: 34px; line-height: 1; }
+  .card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 12px; padding: 16px 18px; margin: 18px 0;
+  }
+  .lang { margin: 22px 0 0; }
+  .lang a { margin-right: 14px; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 56px 0 0; }
+  code { background: var(--card); padding: 1px 5px; border-radius: 4px; font-size: 90%; }
 </style>
 </head>
 <body>
+<div class="wrap">
 
-<h1>Privacy Policy — Fire Simulator</h1>
-<p class="sub">Last updated: 10 December 2026</p>
+  <div class="flame">🔥</div>
+  <h1>Everflame — Privacy Policy</h1>
+  <p class="sub">Application: Everflame (<code>norkatanya.everflame</code>) for Android</p>
+  <p class="sub">Last updated: 12 December 2026</p>
+  <p class="lang"><a href="#en">English</a> <a href="#ru">Русский</a></p>
 
-<p>This policy explains what the <strong>Fire Simulator</strong> Android application
-(package <code>com.firesim.app</code>, the “App”) does with information. Please read it
-before using the App.</p>
+  <h2 id="en">English</h2>
 
-<h2>1. Information the App collects</h2>
-<p>The App itself collects <strong>no personal data</strong>. There are no accounts, no
-sign-in, no analytics and no tracking built into the App. Nothing you do in the App is
-sent to the developer.</p>
+  <div class="card">
+    <strong>Short version.</strong> Everflame does not ask you for any personal data, has no
+    accounts and no server of its own. Your settings stay on your device. Advertising and
+    purchases are handled by Google, which collects data as described below.
+  </div>
 
-<h2>2. Information stored on your device</h2>
-<p>The App saves a few settings locally, on your device only:</p>
-<ul>
-  <li>which flame colour you selected;</li>
-  <li>which flame colours you have unlocked;</li>
-  <li>your chosen interface language.</li>
-</ul>
-<p>This data never leaves your device and is not readable by the developer. Uninstalling
-the App deletes it. You can also clear it at any time through Android Settings →
-Apps → Fire Simulator → Storage → Clear data.</p>
+  <h3>1. Who is responsible</h3>
+  <p>
+    Everflame is developed and published by an independent developer. For any question about
+    this policy or about your data, write to
+    <a href="mailto:norka.tanya@gmail.com">norka.tanya@gmail.com</a>. We answer in English or
+    Russian.
+  </p>
 
-<h2>3. Advertising</h2>
-<p>The App shows <strong>rewarded video ads</strong> supplied by Google AdMob. You only
-see an ad if you choose to watch one in order to unlock an additional flame colour. The
-natural orange flame is always available and never requires an ad.</p>
-<p>To deliver and measure ads, Google may collect and process information such as your
-device’s advertising identifier, IP address, device and operating system details,
-approximate location derived from the IP address, and interactions with the ads. This
-processing is carried out by Google as an independent party, under its own terms:</p>
-<ul>
-  <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
-  <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a></li>
-  <li><a href="https://support.google.com/admob/answer/6128543">AdMob and data collection</a></li>
-</ul>
-<p>You can reset or delete your advertising identifier, and opt out of ad
-personalisation, in Android Settings → Privacy → Ads.</p>
+  <h3>2. What the app itself collects</h3>
+  <p>
+    Nothing. Everflame has no registration, no login, no analytics of its own and no server to
+    send anything to. The following is stored locally on your device only, and is deleted when
+    you uninstall the app:
+  </p>
+  <ul>
+    <li>the flame colour you selected and which colour is currently unlocked;</li>
+    <li>your sound choice and, if you picked your own audio file, a link to that file;</li>
+    <li>whether the full version has been purchased;</li>
+    <li>the interface language you selected.</li>
+  </ul>
 
-<h2>4. Permissions</h2>
-<p>The App requests only two permissions: <code>INTERNET</code>, used solely to load ads,
-and <code>VIBRATE</code>, used for the haptic feedback when you tap the flame. The App does
-not request access to your camera, microphone, location, contacts, photos or files.</p>
+  <h3>3. Your own sound file</h3>
+  <p>
+    If you choose your own audio file, Android's system file picker gives the app permission to
+    read that single file. It is played on your device only. It is never copied, uploaded or
+    sent anywhere.
+  </p>
 
-<h2>5. Children</h2>
-<p>The App is not directed at children under 13 and does not knowingly collect any
-information from them.</p>
+  <h3>4. Advertising (Google AdMob)</h3>
+  <p>
+    Everflame shows rewarded video ads that you start yourself by tapping to unlock a flame
+    colour or a custom sound. Ads are delivered by Google AdMob. To show and measure them,
+    Google may collect and process:
+  </p>
+  <ul>
+    <li>the advertising identifier of your device (Android Advertising ID);</li>
+    <li>IP address, approximate location derived from it, device model, operating system version and language;</li>
+    <li>information about ads shown, viewed and clicked.</li>
+  </ul>
+  <p>
+    This data is processed by Google under its own privacy policy:
+    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>,
+    and for advertising specifically:
+    <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a>.
+  </p>
+  <p>
+    You can reset or delete your advertising identifier and turn off ad personalisation in
+    <em>Settings → Google → Ads</em> on your Android device. Buying the full version removes
+    ads from the app completely.
+  </p>
 
-<h2>6. Your rights</h2>
-<p>Because the developer holds no personal data about you, there is nothing to request,
-correct or delete on the developer’s side. For the data processed by Google in connection
-with advertising, please exercise your rights — including those under the GDPR, the UK
-GDPR and the CCPA — directly with Google using the links in section 3.</p>
+  <h3>5. Purchases (Google Play Billing)</h3>
+  <p>
+    The full version is a one-time purchase processed entirely by Google Play. The app never
+    sees or stores your name, card number or payment details — it only receives from Google
+    the fact that the purchase exists, so that it can unlock the features. Refunds and payment
+    questions are handled by Google Play support.
+  </p>
 
-<h2>7. Selling of data</h2>
-<p>The developer does not sell, rent or share any personal information, because none is
-collected.</p>
+  <h3>6. Permissions the app requests</h3>
+  <ul>
+    <li><code>INTERNET</code> — to load ads and to contact Google Play for purchases.</li>
+    <li><code>VIBRATE</code> — short haptic feedback when you tap the fire.</li>
+    <li><code>AD_ID</code> — added automatically by the Google AdMob library for the advertising identifier.</li>
+  </ul>
+  <p>The app does not request access to the camera, microphone, contacts, location or your photo library.</p>
 
-<h2>8. Changes</h2>
-<p>If this policy changes, the updated version will be published on this page with a new
-“Last updated” date.</p>
+  <h3>7. Children</h3>
+  <p>
+    Everflame is not directed to children under 13 and we do not knowingly collect any data
+    from them. If you believe a child has provided data through the advertising services used
+    in the app, write to us and we will help you contact the relevant provider.
+  </p>
 
-<h2>9. Contact</h2>
-<p>Questions about this policy: <a href="mailto:norka.tanya@gmail.com">norka.tanya@gmail.com</a></p>
+  <h3>8. Your rights</h3>
+  <p>
+    Because the app stores nothing about you on our side, there is nothing for us to export or
+    erase: uninstalling the app removes all local data. For data held by Google as an
+    independent controller (advertising, purchases), use the controls in your Google account or
+    contact Google. If you live in the EEA, the UK, or California, you keep all rights granted
+    by the GDPR, UK GDPR or CCPA respectively; write to us and we will help where we can.
+  </p>
 
-<hr>
+  <h3>9. Changes to this policy</h3>
+  <p>
+    If the app starts to collect or use data differently, this page will be updated and the date
+    at the top will change. The current version is always available at this address.
+  </p>
 
-<h1 id="ru" lang="ru">Политика конфиденциальности — Fire Simulator</h1>
-<p class="sub" lang="ru">Последнее обновление: 10 декабря 2026 г.</p>
+  <h3>10. Contact</h3>
+  <p><a href="mailto:norka.tanya@gmail.com">norka.tanya@gmail.com</a></p>
 
-<div lang="ru">
-<p>Эта политика объясняет, как приложение <strong>Fire Simulator</strong> для Android
-(пакет <code>com.firesim.app</code>, далее «Приложение») обращается с информацией.
-Пожалуйста, прочитайте её перед использованием.</p>
+  <hr>
 
-<h2>1. Какие данные собирает Приложение</h2>
-<p>Само Приложение <strong>не собирает персональные данные</strong>. В нём нет аккаунтов,
-входа, аналитики и встроенного отслеживания. Ничего из того, что вы делаете в Приложении,
-не передаётся разработчику.</p>
+  <h2 id="ru">Русский</h2>
 
-<h2>2. Что хранится на вашем устройстве</h2>
-<p>Приложение сохраняет локально, только на вашем устройстве:</p>
-<ul>
-  <li>выбранный цвет пламени;</li>
-  <li>какие цвета пламени вы открыли;</li>
-  <li>выбранный язык интерфейса.</li>
-</ul>
-<p>Эти данные не покидают устройство и недоступны разработчику. Удаление Приложения
-удаляет их. Также их можно стереть в «Настройки → Приложения → Fire Simulator →
-Память → Очистить данные».</p>
+  <div class="card">
+    <strong>Коротко.</strong> Everflame не спрашивает у вас никаких личных данных, не требует
+    регистрации и не имеет собственного сервера. Настройки хранятся только на вашем устройстве.
+    Рекламу и покупки обрабатывает Google — какие данные при этом собираются, описано ниже.
+  </div>
 
-<h2>3. Реклама</h2>
-<p>Приложение показывает <strong>рекламу с вознаграждением</strong> от Google AdMob.
-Реклама показывается только если вы сами решили посмотреть её, чтобы открыть
-дополнительный цвет пламени. Натуральный оранжевый огонь доступен всегда и рекламы
-не требует.</p>
-<p>Для показа и измерения рекламы Google может собирать и обрабатывать данные: рекламный
-идентификатор устройства, IP-адрес, сведения об устройстве и операционной системе,
-приблизительное местоположение по IP-адресу, а также взаимодействие с рекламой. Эту
-обработку Google осуществляет самостоятельно, на основании собственных условий — ссылки
-приведены в английской версии раздела 3 выше.</p>
-<p>Сбросить или удалить рекламный идентификатор и отключить персонализацию рекламы можно
-в «Настройки → Конфиденциальность → Реклама».</p>
+  <h3>1. Кто отвечает за приложение</h3>
+  <p>
+    Everflame выпускает независимый разработчик. Любые вопросы об этой политике и о ваших
+    данных — на адрес <a href="mailto:norka.tanya@gmail.com">norka.tanya@gmail.com</a>.
+    Отвечаем на русском или английском.
+  </p>
 
-<h2>4. Разрешения</h2>
-<p>Приложение запрашивает только два разрешения: <code>INTERNET</code> — исключительно для
-загрузки рекламы, и <code>VIBRATE</code> — для отклика вибрацией при касании пламени.
-Доступ к камере, микрофону, геолокации, контактам, фотографиям и файлам не запрашивается.</p>
+  <h3>2. Что собирает само приложение</h3>
+  <p>
+    Ничего. В Everflame нет регистрации, входа, собственной аналитики и сервера, куда можно было
+    бы что-то отправить. На устройстве локально хранится только следующее, и оно удаляется
+    вместе с приложением:
+  </p>
+  <ul>
+    <li>выбранный цвет пламени и то, какой цвет сейчас разблокирован;</li>
+    <li>выбор звука и, если вы указали свой аудиофайл, ссылка на него;</li>
+    <li>отметка о покупке полной версии;</li>
+    <li>выбранный язык интерфейса.</li>
+  </ul>
 
-<h2>5. Дети</h2>
-<p>Приложение не предназначено для детей младше 13 лет и сознательно не собирает
-информацию о них.</p>
+  <h3>3. Ваш собственный звук</h3>
+  <p>
+    Если вы выбираете свой аудиофайл, системный выбор файлов Android выдаёт приложению доступ
+    только к этому одному файлу. Он воспроизводится на вашем устройстве и никуда не копируется,
+    не загружается и не передаётся.
+  </p>
 
-<h2>6. Ваши права</h2>
-<p>Поскольку разработчик не хранит ваших персональных данных, запрашивать, исправлять или
-удалять на его стороне нечего. В отношении данных, обрабатываемых Google в связи с
-рекламой, реализуйте свои права — включая права по GDPR, UK GDPR и CCPA — непосредственно
-через Google по ссылкам из раздела 3.</p>
+  <h3>4. Реклама (Google AdMob)</h3>
+  <p>
+    Everflame показывает видеорекламу с вознаграждением, которую вы запускаете сами, когда
+    хотите открыть цвет пламени или свой звук. Рекламу доставляет Google AdMob. Для её показа и
+    учёта Google может собирать и обрабатывать:
+  </p>
+  <ul>
+    <li>рекламный идентификатор устройства (Android Advertising ID);</li>
+    <li>IP-адрес и приблизительное местоположение по нему, модель устройства, версию системы и язык;</li>
+    <li>сведения о показанных, просмотренных и нажатых объявлениях.</li>
+  </ul>
+  <p>
+    Эти данные обрабатывает Google по своей политике:
+    <a href="https://policies.google.com/privacy?hl=ru" target="_blank" rel="noopener">policies.google.com/privacy</a>,
+    и отдельно для рекламы —
+    <a href="https://policies.google.com/technologies/partner-sites?hl=ru" target="_blank" rel="noopener">как Google использует информацию из приложений, которые применяют её сервисы</a>.
+  </p>
+  <p>
+    Сбросить или удалить рекламный идентификатор и отключить персонализацию рекламы можно в
+    <em>Настройках → Google → Реклама</em> на вашем устройстве. Покупка полной версии убирает
+    рекламу из приложения полностью.
+  </p>
 
-<h2>7. Передача данных третьим лицам</h2>
-<p>Разработчик не продаёт, не сдаёт в аренду и не передаёт персональные данные, так как
-не собирает их.</p>
+  <h3>5. Покупки (Google Play Billing)</h3>
+  <p>
+    Полная версия — разовая покупка, которую целиком проводит Google Play. Приложение не видит и
+    не хранит ваше имя, номер карты и платёжные данные: от Google оно получает только сам факт
+    покупки, чтобы открыть возможности. Возвраты и вопросы по оплате решает поддержка Google
+    Play.
+  </p>
 
-<h2>8. Изменения</h2>
-<p>При изменении политики обновлённая версия публикуется на этой странице с новой датой
-обновления.</p>
+  <h3>6. Разрешения, которые запрашивает приложение</h3>
+  <ul>
+    <li><code>INTERNET</code> — загрузка рекламы и связь с Google Play для покупок.</li>
+    <li><code>VIBRATE</code> — короткая вибрация при касании огня.</li>
+    <li><code>AD_ID</code> — добавляется автоматически библиотекой Google AdMob для рекламного идентификатора.</li>
+  </ul>
+  <p>Приложение не запрашивает камеру, микрофон, контакты, местоположение и доступ к вашим фотографиям.</p>
 
-<h2>9. Контакт</h2>
-<p>Вопросы по политике: <a href="mailto:norka.tanya@gmail.com">norka.tanya@gmail.com</a></p>
+  <h3>7. Дети</h3>
+  <p>
+    Everflame не адресовано детям младше 13 лет, и мы сознательно не собираем их данные. Если вы
+    считаете, что через рекламные сервисы в приложении были получены данные ребёнка, напишите
+    нам — поможем обратиться к соответствующему поставщику.
+  </p>
+
+  <h3>8. Ваши права</h3>
+  <p>
+    Поскольку на нашей стороне о вас ничего не хранится, нам нечего выгружать или удалять:
+    удаление приложения стирает все локальные данные. По данным, которые как самостоятельный
+    оператор обрабатывает Google (реклама, покупки), пользуйтесь настройками своего аккаунта
+    Google или обращайтесь в Google. Если вы живёте в ЕЭЗ, Великобритании или Калифорнии, за
+    вами сохраняются все права, которые дают GDPR, UK GDPR и CCPA соответственно; напишите нам,
+    и мы поможем, чем сможем.
+  </p>
+
+  <h3>9. Изменения политики</h3>
+  <p>
+    Если приложение начнёт собирать или использовать данные иначе, эта страница будет обновлена,
+    а дата вверху изменится. Действующая версия всегда доступна по этому адресу.
+  </p>
+
+  <h3>10. Контакт</h3>
+  <p><a href="mailto:norka.tanya@gmail.com">norka.tanya@gmail.com</a></p>
+
 </div>
-
 </body>
 </html>

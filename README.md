@@ -1,10 +1,7 @@
-# Fire Simulator — Privacy Policy
+# Everflame — Privacy Policy
 
-Privacy policy for the **Fire Simulator** Android app (`com.firesim.app`).
+Privacy policy for the Android app **Everflame** (`norkatanya.everflame`), in English and Russian.
 
-Published at: https://vaskovatk.github.io/fire-simulator-privacy/
-
-The page is bilingual (English and Russian) and is the URL referenced from the app's
-settings screen and from the Google Play listing.
+Published page: https://vaskovatk.github.io/everflame-privacy/
 
 Contact: norka.tanya@gmail.com
